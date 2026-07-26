@@ -110,9 +110,9 @@ Not law — this is standard practice, and every course on this list covers it a
 
 ### 🌊 Two coastal notes
 
-Marked as inference, not verified fact: a hive a few kilometres from the Pacific will see **more damp and salt** than the inland apiaries most courses demonstrate on. Expect to pay more attention to ventilation and to protecting the woodwork. Worth asking specifically at [ENAPI](../courses/00-enapi-2026.md) — there will be coastal beekeepers there who've solved it.
+Marked as inference, not verified fact: a hive a few kilometres from the Pacific will see **more damp and salt** than the inland apiaries most courses demonstrate on. Expect to pay more attention to ventilation and to protecting the woodwork. Worth asking specifically at [ENAPI](../courses/03-enapi-2026.md) — there will be coastal beekeepers there who've solved it.
 
-On forage: Pichilemu sits in the **matorral esclerófilo** of central Chile, and the Universidad de Chile's [$30.000 manual](../courses/08-uchile-extension-apicultura.md) maps exactly which of those native species produce nectar and in which month. That's the most directly useful book you can buy for this specific plot. 🌿
+On forage: Pichilemu sits in the **matorral esclerófilo** of central Chile, and the Universidad de Chile's [$30.000 manual](../courses/09-uchile-extension-apicultura.md) maps exactly which of those native species produce nectar and in which month. That's the most directly useful book you can buy for this specific plot. 🌿
 
 ---
 

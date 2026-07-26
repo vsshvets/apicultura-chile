@@ -20,7 +20,7 @@
 
 ## 🐝 What it is
 
-The veterinary faculty's counterpart to the forestry faculty's [Curso de Extensión](08-uchile-extension-apicultura.md). Same university, different school, different emphasis — as you'd expect from a vet faculty, it leans towards colony health and animal production.
+The veterinary faculty's counterpart to the forestry faculty's [Curso de Extensión](09-uchile-extension-apicultura.md). Same university, different school, different emphasis — as you'd expect from a vet faculty, it leans towards colony health and animal production.
 
 The stated purpose is for participants *"to understand the principles and concepts that govern"* beekeeping, and to integrate the competencies needed to work in the sector.
 
@@ -51,4 +51,4 @@ No confirmable dates, no confirmable price, and even if it runs it's in La Pinta
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Apicultura Orgánica](10-uchile-apicultura-organica.md) · [Next: Santo Tomás →](12-santo-tomas-diplomado.md)
+[← Back to the main page](../README.md) · [← Previous: Apicultura Orgánica](11-uchile-apicultura-organica.md) · [Next: Santo Tomás →](13-santo-tomas-diplomado.md)

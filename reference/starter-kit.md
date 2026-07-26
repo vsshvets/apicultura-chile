@@ -25,7 +25,7 @@ Buy the **equipment** a few weeks before the bees, so everything is assembled, p
 | A package of bees | *paquete de abejas* | Less common in Chile |
 | A caught swarm | *enjambre* | Free, and completely unpredictable. Not a first hive. |
 
-💡 **Ask about local genetics.** Bees adapted to central Chile's climate will do better at Tryzub than stock trucked in from elsewhere. Ask at [ENAPI](../courses/00-enapi-2026.md) — the suppliers will all be there.
+💡 **Ask about local genetics.** Bees adapted to central Chile's climate will do better at Tryzub than stock trucked in from elsewhere. Ask at [ENAPI](../courses/03-enapi-2026.md) — the suppliers will all be there.
 
 ---
 
@@ -101,7 +101,7 @@ This is not optional caution — UC Temuco requires it as a condition of enrolme
 |---|---|
 | [**Agro-Apicultura (apicola.cl)**](https://www.apicola.cl/) | The largest Chilean supplier. Full catalogue online — machinery, clothing, materials, tools, health and nutrition products, queen-rearing kit, jars. Multiple branches. |
 | **Granja Apícola Araucanía** | Aldunate 40, Temuco — mail order to the regions |
-| **[ENAPI 2026](../courses/00-enapi-2026.md)** | 🎪 Suppliers will be at the *feria de innovación apícola* in San Fernando, 30 July – 1 August. Best chance to see gear in person before buying. |
+| **[ENAPI 2026](../courses/03-enapi-2026.md)** | 🎪 Suppliers will be at the *feria de innovación apícola* in San Fernando, 30 July – 1 August. Best chance to see gear in person before buying. |
 
 ---
 

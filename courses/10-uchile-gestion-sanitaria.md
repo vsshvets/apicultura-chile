@@ -20,7 +20,7 @@
 
 ## 🐝 What it is
 
-The specialist follow-on to the [Curso de Extensión](08-uchile-extension-apicultura.md): a deep dive into the two things that actually decide whether a colony lives or dies — **disease and nutrition**.
+The specialist follow-on to the [Curso de Extensión](09-uchile-extension-apicultura.md): a deep dive into the two things that actually decide whether a colony lives or dies — **disease and nutrition**.
 
 | Week | Covers |
 |---|---|
@@ -50,4 +50,4 @@ Note that completing [Apicultura Natural Regenerativa](01-apicultura-natural-reg
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: U. de Chile Extensión](08-uchile-extension-apicultura.md) · [Next: Apicultura Orgánica →](10-uchile-apicultura-organica.md)
+[← Back to the main page](../README.md) · [← Previous: U. de Chile Extensión](09-uchile-extension-apicultura.md) · [Next: Apicultura Orgánica →](11-uchile-apicultura-organica.md)

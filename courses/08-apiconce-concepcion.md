@@ -45,4 +45,4 @@ The **Municipalidad de Concepción** runs a completely **free** *Curso Básico d
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: UC Temuco](06-uct-temuco.md) · [Next: U. de Chile Extensión →](08-uchile-extension-apicultura.md)
+[← Back to the main page](../README.md) · [← Previous: UC Temuco](07-uct-temuco.md) · [Next: U. de Chile Extensión →](09-uchile-extension-apicultura.md)

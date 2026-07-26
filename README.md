@@ -20,17 +20,17 @@ There are three things I think we should do, in this order. Everything else on t
 
 | # | What | When | Where | Cost per person |
 |---|---|---|---|---|
-| 🥇 | **[ENAPI 2026](courses/00-enapi-2026.md)** — the national beekeeping meet-up | **30 Jul – 1 Aug 2026** ⏰ *this week* | San Fernando, O'Higgins | Low / free entry |
-| 🥈 | **[Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md)** — the real course | 22 Aug → 6 Dec 2026 | San Vicente de Tagua Tagua, O'Higgins | **$380.000** |
-| 🥉 | **[Apimedicina](courses/02-apimedicina.md)** — the low-time-commitment version | Sept 2026 (date TBC) | Online + Isla de Maipo, RM | **$260.000** |
+| 🥇 | **[Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md)** — the real course | 22 Aug → 6 Dec 2026 | San Vicente de Tagua Tagua, O'Higgins | **$380.000** |
+| 🥈 | **[Apimedicina](courses/02-apimedicina.md)** — the low-time-commitment version | Sept 2026 (date TBC) | Online + Isla de Maipo, RM | **$260.000** |
+| 🥉 | **[ENAPI 2026](courses/03-enapi-2026.md)** — the national beekeeping meet-up | **30 Jul – 1 Aug 2026** ⏰ *this week* | San Fernando, O'Higgins | Low / free entry |
 
-**My recommendation: go to ENAPI this week, then sign up for Apicultura Natural Regenerativa.** 🐝
+**My recommendation: Apicultura Natural Regenerativa.** 🐝
 
-ENAPI is four days away and about an hour and three quarters from Pichilemu. It's free or close to it, and it puts the whole Chilean beekeeping world in one place for three days.
+It's the one that actually teaches you to keep a hive alive. Five weekends between August and December, in our own region, working real hives at every stage of the season rather than seeing one snapshot. Meals, camping and equipment loan are all included in the $380.000.
 
-That means we can walk the *feria* and talk to actual beekeepers before spending a peso on a course. Then Apicultura Natural Regenerativa is the one that actually teaches you to keep a hive alive, in our own region, across the full season.
+**Second, and honestly a close second: Apimedicina.** Three one-hour evening classes online plus one full Sunday in the field — about nine hours in total, taught in a group so small it may just be the two of us and the instructor. If five weekends is more than the calendar can take, this is the one to do, and it's the better course to *start* with if you'd rather test the water than commit. 💻
 
-If five weekends over four months sounds like too much (fair — you know how my calendar looks), **Apimedicina** is the honest alternative: three one-hour evening classes online plus one Sunday in the field. That's it. 💻
+**Third: ENAPI**, which isn't a course at all — it's the national beekeeping gathering, it's free, and it's happening in San Fernando in four days. Worth a day of your time precisely *because* it comes before the courses start: you can talk to real beekeepers and see equipment before we commit to anything. ⏰
 
 ---
 
@@ -54,30 +54,30 @@ Worth stating out loud, because it changes the ranking completely:
 
 | Rank | Course | Start | Format | Where | Cost |
 |---|---|---|---|---|---|
-| 🥇 | **[ENAPI 2026](courses/00-enapi-2026.md)** | 30 Jul 2026 | 3-day event | San Fernando 🚗 ~1h45 | Low / free |
-| 🥈 | **[Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md)** | 22 Aug 2026 | Hybrid, 5 weekends, 60 hrs | San Vicente de T.T. 🚗 ~2h15 | $380.000 |
-| 🥉 | **[Apimedicina — Orgánica y Medicinal](courses/02-apimedicina.md)** | Sept 2026 (TBC) | 3 online hrs + 1 field day | Isla de Maipo 🚗 ~2h30 | $260.000 |
+| 🥇 | **[Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md)** | 22 Aug 2026 | Hybrid, 5 weekends, 60 hrs | San Vicente de T.T. 🚗 ~2h15 | $380.000 |
+| 🥈 | **[Apimedicina — Orgánica y Medicinal](courses/02-apimedicina.md)** | Sept 2026 (TBC) | 3 online hrs + 1 field day | Isla de Maipo 🚗 ~2h30 | $260.000 |
+| 🥉 | **[ENAPI 2026](courses/03-enapi-2026.md)** | 30 Jul 2026 ⏰ | 3-day event, not a course | San Fernando 🚗 ~1h45 | Low / free |
 
 ### 💡 Tier 2 — Cheap add-ons, do any or all
 
 | Rank | Course | Start | Format | Where | Cost |
 |---|---|---|---|---|---|
-| 4 | **[Aldea del Encuentro](courses/03-aldea-del-encuentro.md)** | Rolling, most Saturdays | 3.5-hr workshop | La Reina, Santiago | ~$45.000 (**$40.000 each as a pair**) |
-| 5 | **[Agroconsultar online](courses/04-agroconsultar-online.md)** | Rolling monthly | 4 weeks, self-paced | 💻 Online | $60.000 |
-| 6 | **[Chile Agrícola + SAG library](courses/05-free-resources.md)** | Anytime | Videos + manuals | 💻 Online | **Free** 🆓 |
+| 4 | **[Aldea del Encuentro](courses/04-aldea-del-encuentro.md)** | Rolling, most Saturdays | 3.5-hr workshop | La Reina, Santiago | ~$45.000 (**$40.000 each as a pair**) |
+| 5 | **[Agroconsultar online](courses/05-agroconsultar-online.md)** | Rolling monthly | 4 weeks, self-paced | 💻 Online | $60.000 |
+| 6 | **[Chile Agrícola + SAG library](courses/06-free-resources.md)** | Anytime | Videos + manuals | 💻 Online | **Free** 🆓 |
 
 ### ❌ Tier 3 — Good courses, wrong fit for us
 
 | Course | Start | Cost | Why not |
 |---|---|---|---|
-| **[UC Temuco — Iniciación Apícola](courses/06-uct-temuco.md)** | 5 Sep 2026 | $300.000 + $25.000 | Excellent beginner course. Roughly 600+ km away. |
-| **[APICONCE Concepción](courses/07-apiconce-concepcion.md)** | Oct 2026 | $150.000 | Best value in Chile. Still ~400 km away. |
-| **[U. de Chile — Extensión en Apicultura](courses/08-uchile-extension-apicultura.md)** | Cohort finished Jun 2026 | $370.000 + $30.000 | The classic beginner course. Missed it — watch for 2027. |
-| **[U. de Chile — Gestión Sanitaria y Nutrición](courses/09-uchile-gestion-sanitaria.md)** | 1 Aug 2026 | $370.000 + $30.000 | **Requires 2 years of experience.** Save it for year two. |
-| **[U. de Chile — Apicultura Orgánica](courses/10-uchile-apicultura-organica.md)** | Cohort finished Jul 2026 | $370.000 + $30.000 | Certification-focused. Not relevant for one hive. |
-| **[FAVET U. de Chile — Iniciación Apícola](courses/11-favet-uchile.md)** | No 2026 dates published | ~$300.000–370.000 | Recurring course, currently dark. Worth one phone call. |
-| **[Santo Tomás — Diplomado](courses/12-santo-tomas-diplomado.md)** | 21 Aug 2026 | $800.000 | 100 hours, six months, built for selling honey commercially. |
-| **[Crate Capacita — SENCE](courses/13-crate-capacita-sence.md)** | "Por definir" | $197.088 | Only interesting if we run it through a company's *franquicia tributaria*. |
+| **[UC Temuco — Iniciación Apícola](courses/07-uct-temuco.md)** | 5 Sep 2026 | $300.000 + $25.000 | Excellent beginner course. Roughly 600+ km away. |
+| **[APICONCE Concepción](courses/08-apiconce-concepcion.md)** | Oct 2026 | $150.000 | Best value in Chile. Still ~400 km away. |
+| **[U. de Chile — Extensión en Apicultura](courses/09-uchile-extension-apicultura.md)** | Cohort finished Jun 2026 | $370.000 + $30.000 | The classic beginner course. Missed it — watch for 2027. |
+| **[U. de Chile — Gestión Sanitaria y Nutrición](courses/10-uchile-gestion-sanitaria.md)** | 1 Aug 2026 | $370.000 + $30.000 | **Requires 2 years of experience.** Save it for year two. |
+| **[U. de Chile — Apicultura Orgánica](courses/11-uchile-apicultura-organica.md)** | Cohort finished Jul 2026 | $370.000 + $30.000 | Certification-focused. Not relevant for one hive. |
+| **[FAVET U. de Chile — Iniciación Apícola](courses/12-favet-uchile.md)** | No 2026 dates published | ~$300.000–370.000 | Recurring course, currently dark. Worth one phone call. |
+| **[Santo Tomás — Diplomado](courses/13-santo-tomas-diplomado.md)** | 21 Aug 2026 | $800.000 | 100 hours, six months, built for selling honey commercially. |
+| **[Crate Capacita — SENCE](courses/14-crate-capacita-sence.md)** | "Por definir" | $197.088 | Only interesting if we run it through a company's *franquicia tributaria*. |
 
 ---
 
@@ -136,10 +136,10 @@ Whether it applies at all depends on one thing: whether the property sits inside
 
 ## 🚦 What I suggest we do next
 
-1. **This week** — block 30 July to 1 August for [ENAPI in San Fernando](courses/00-enapi-2026.md). Even one day of it is worth the drive. 🚗
-2. **This week** — ask Pichilemu's DOM whether Tryzub is inside the *límite urbano*, and register at [sipecweb.sag.gob.cl](https://sipecweb.sag.gob.cl/acceso/). Both free. See [the Tryzub page](reference/hive-at-tryzub.md).
-3. **Before mid-August** — decide between [Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md) ($380.000, five weekends, the full season) and [Apimedicina](courses/02-apimedicina.md) ($260.000, three evenings plus one Sunday). Reserve with the 20% deposit — *cupos son limitados*.
-4. **Optional, any evening** — put on the free [Chile Agrícola videos](courses/05-free-resources.md) while making dinner. Costs nothing, and the first course lands much better.
+1. **Before mid-August** — pick the course. [Apicultura Natural Regenerativa](courses/01-apicultura-natural-regenerativa.md) ($380.000, five weekends, the full season) or [Apimedicina](courses/02-apimedicina.md) ($260.000, three evenings plus one Sunday). Reserve with the 20% deposit — *cupos son limitados*. 🐝
+2. **This week, if you can** — [ENAPI in San Fernando](courses/03-enapi-2026.md), 30 July to 1 August. Free, and it's the one chance to talk to beekeepers before we commit. Even one day is worth the drive. 🚗
+3. **This week** — ask Pichilemu's DOM whether Tryzub is inside the *límite urbano*, and register at [sipecweb.sag.gob.cl](https://sipecweb.sag.gob.cl/acceso/). Both free. See [the Tryzub page](reference/hive-at-tryzub.md).
+4. **Optional, any evening** — put on the free [Chile Agrícola videos](courses/06-free-resources.md) while making dinner. Costs nothing, and the first course lands much better.
 5. **September / October** — buy the *núcleo* and the gear. See the [starter kit](reference/starter-kit.md).
 
 ---
@@ -147,7 +147,7 @@ Whether it applies at all depends on one thing: whether the property sits inside
 ## 🚧 Limits of this research
 
 - **Prices and dates change.** Everything here was read off the source on **26 July 2026**. Confirm before you transfer money.
-- **Two entries are marked 🟡 unconfirmed:** [Apimedicina's](courses/02-apimedicina.md) September practical date and [Aldea del Encuentro's](courses/03-aldea-del-encuentro.md) current prices. Both need a WhatsApp to confirm — the contacts are on their pages.
+- **Two entries are marked 🟡 unconfirmed:** [Apimedicina's](courses/02-apimedicina.md) September practical date and [Aldea del Encuentro's](courses/04-aldea-del-encuentro.md) current prices. Both need a WhatsApp to confirm — the contacts are on their pages.
 - **Drive times are approximate.** I estimated them from the map rather than measuring; check on Google Maps before committing to a weekend.
 - **This is not exhaustive.** I covered national providers, universities and O'Higgins / RM options. There are municipal courses (*cursos municipales*) that appear with little notice and are often free — worth asking at ENAPI.
 - **No course was attended.** This is desk research on published information, not a review.

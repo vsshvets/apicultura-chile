@@ -49,4 +49,4 @@ Relevant only if we ever end up with enough hives to sell honey commercially and
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Gestión Sanitaria](09-uchile-gestion-sanitaria.md) · [Next: FAVET →](11-favet-uchile.md)
+[← Back to the main page](../README.md) · [← Previous: Gestión Sanitaria](10-uchile-gestion-sanitaria.md) · [Next: FAVET →](12-favet-uchile.md)

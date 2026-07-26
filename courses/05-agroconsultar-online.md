@@ -67,4 +67,4 @@ The enrolment window closed on **24 July 2026** and they run rolling monthly int
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Aldea del Encuentro](03-aldea-del-encuentro.md) · [Next: Free resources →](05-free-resources.md)
+[← Back to the main page](../README.md) · [← Previous: Aldea del Encuentro](04-aldea-del-encuentro.md) · [Next: Free resources →](06-free-resources.md)

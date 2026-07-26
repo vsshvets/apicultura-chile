@@ -54,7 +54,7 @@ Chilean municipalities run **free** beginner beekeeping courses that appear with
 - 🏛️ **Municipalidad de Concepción** — a free *Curso Básico de Apicultura* at the Museo de Historia Natural, running across four Saturdays in November and December
 - 🏫 **Escuela Municipal de Apicultura** programmes appear in various communes each year
 
-These are advertised on municipal social media and nowhere else, so they're hard to plan around. **Ask about them at [ENAPI](00-enapi-2026.md)** — INDAP and SERCOTEC are on the organising committee and will know what's coming in O'Higgins.
+These are advertised on municipal social media and nowhere else, so they're hard to plan around. **Ask about them at [ENAPI](03-enapi-2026.md)** — INDAP and SERCOTEC are on the organising committee and will know what's coming in O'Higgins.
 
 ## ✅ Why it fits us
 
@@ -71,4 +71,4 @@ Watch the INDAP and SAG videos this week, before ENAPI. Two or three hours of ba
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Agroconsultar](04-agroconsultar-online.md) · [Next: UC Temuco →](06-uct-temuco.md)
+[← Back to the main page](../README.md) · [← Previous: Agroconsultar](05-agroconsultar-online.md) · [Next: UC Temuco →](07-uct-temuco.md)

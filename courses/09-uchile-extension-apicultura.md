@@ -56,4 +56,4 @@ It's a field guide to which native plants of central Chile produce nectar and wh
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: APICONCE](07-apiconce-concepcion.md) · [Next: Gestión Sanitaria →](09-uchile-gestion-sanitaria.md)
+[← Back to the main page](../README.md) · [← Previous: APICONCE](08-apiconce-concepcion.md) · [Next: Gestión Sanitaria →](10-uchile-gestion-sanitaria.md)

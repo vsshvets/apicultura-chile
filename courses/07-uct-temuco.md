@@ -53,4 +53,4 @@ If you were anywhere between Los Ángeles and Osorno this would be my first pick
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Free resources](05-free-resources.md) · [Next: APICONCE →](07-apiconce-concepcion.md)
+[← Back to the main page](../README.md) · [← Previous: Free resources](06-free-resources.md) · [Next: APICONCE →](08-apiconce-concepcion.md)

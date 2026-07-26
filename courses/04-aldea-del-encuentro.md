@@ -67,4 +67,4 @@ If you're on the fence about spending $380.000 on the [San Vicente course](01-ap
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Apimedicina](02-apimedicina.md) · [Next: Agroconsultar →](04-agroconsultar-online.md)
+[← Back to the main page](../README.md) · [← Previous: ENAPI 2026](03-enapi-2026.md) · [Next: Agroconsultar →](05-agroconsultar-online.md)

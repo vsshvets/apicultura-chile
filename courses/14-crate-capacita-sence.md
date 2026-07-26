@@ -37,7 +37,7 @@ Whether that's worth doing is a question for an accountant, not for me, and it d
 ## ❌ Why it's not in the plan
 
 1. **No start date.** *"Por definir"* is not something you can plan a season around, and the beekeeping calendar does not wait. ⏳
-2. **No practical component.** 30 hours, fully online. [Agroconsultar](04-agroconsultar-online.md) covers the same ground, asynchronously, with a certificate, for **$60.000** — a third of the price. Unless the tax treatment changes the arithmetic, that's simply the better buy.
+2. **No practical component.** 30 hours, fully online. [Agroconsultar](05-agroconsultar-online.md) covers the same ground, asynchronously, with a certificate, for **$60.000** — a third of the price. Unless the tax treatment changes the arithmetic, that's simply the better buy.
 3. **Nothing distinctive in the content.** The syllabus is fine and generic.
 
 ## 📞 Contact
@@ -48,4 +48,4 @@ Whether that's worth doing is a question for an accountant, not for me, and it d
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Santo Tomás](12-santo-tomas-diplomado.md)
+[← Back to the main page](../README.md) · [← Previous: Santo Tomás](13-santo-tomas-diplomado.md)

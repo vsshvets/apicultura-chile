@@ -1,4 +1,4 @@
-# 🥈 Formación en Apicultura Natural Regenerativa
+# 🥇 Formación en Apicultura Natural Regenerativa
 
 **Escuela de Apicultura Natural Regenerativa de Chile · The one I'd actually sign up for.**
 
@@ -24,7 +24,7 @@
 
 ## 🐝 What it is
 
-This is a full-season *formación*, not a weekend crash course. That's the entire point of it, and it's why I'd rank it first among actual courses.
+This is a full-season *formación*, not a weekend crash course. That's the entire point of it, and it's why it's first on the list.
 
 You work the **same hives at five different moments** between late winter and early summer. In August the colony is coming out of winter and starving. By September it's exploding and trying to swarm.
 
@@ -91,4 +91,4 @@ The same school runs a **100% online intensive** — 30 hours of live Zoom class
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: ENAPI 2026](00-enapi-2026.md) · [Next: Apimedicina →](02-apimedicina.md)
+[← Back to the main page](../README.md) · [Next: Apimedicina →](02-apimedicina.md)

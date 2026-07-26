@@ -1,4 +1,4 @@
-# 🥉 Curso de Apicultura Orgánica y Medicinal — Apimedicina
+# 🥈 Curso de Apicultura Orgánica y Medicinal — Apimedicina
 
 **Three evening hours online plus one Sunday in the field. The lowest-time-cost route to actually handling bees.**
 
@@ -104,4 +104,4 @@ Used gear from another apiary is a disease vector. See the [starter kit](../refe
 
 ---
 
-[← Back to the main page](../README.md) · [← Previous: Apicultura Natural Regenerativa](01-apicultura-natural-regenerativa.md) · [Next: Aldea del Encuentro →](03-aldea-del-encuentro.md)
+[← Back to the main page](../README.md) · [← Previous: Apicultura Natural Regenerativa](01-apicultura-natural-regenerativa.md) · [Next: ENAPI 2026 →](03-enapi-2026.md)
