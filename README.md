@@ -91,9 +91,9 @@ There is also a real benefit, not just paperwork: once you're registered, **farm
 
 ### 🏡 And one rule specific to putting a hive at the house
 
-If Tryzub falls **inside Pichilemu's urban limit**, the *Reglamento de Apicultura Urbana* requires the plot to be **over 500 m²**, the neighbouring plots to be **equal or larger**, and **written permission from each adjoining owner**. That last requirement had a two-year grace period which **expired on 10 June 2026** — so it's enforceable now. ⏰
+**Corrected 30 Nov 2026.** Tryzub is Lote 14 of the **Condominio Olas de Punta Lobos**, which Pichilemu's DOM placed under the condominium law (Ley 21.442, resolución N° 3 of 30 Nov 2023). So the neighbour-signature route (Decreto 22 art. 3 a) does **not** apply: it is only for sites *not* under that law. If the lot is inside the urban limit (three records say it almost certainly is), art. 3 b) applies: the **condo's reglamento must expressly allow hives** and the **administration committee must consent**. The registered reglamento never mentions bees or hives, so it has to be amended first.
 
-Whether it applies at all depends on one thing: whether the property sits inside or outside the *límite urbano*. Pichilemu's Dirección de Obras Municipales can tell you for free.
+Pichilemu's Dirección de Obras Municipales can confirm the urban limit for free.
 
 👉 **[What it takes to have a hive at Tryzub](reference/hive-at-tryzub.md)** — the full answer, with the legal text and a ten-step checklist
 

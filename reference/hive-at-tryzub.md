@@ -6,7 +6,27 @@
 
 ---
 
-## ⚡ Bottom line
+## 🔁 Correction, 30 November 2026: Tryzub is a condominium lot
+
+This page was written assuming Tryzub is a standalone house. It is not. Lote 14 belongs to the **Condominio Olas de Punta Lobos**, and Pichilemu's DOM placed that subdivision under the condominium law, Ley 21.442 (resolución N° 3, 30 Nov 2023, per the title report of 23 Oct 2025). That changes which clause of Decreto 22 applies:
+
+- **Art. 3 a)**, the neighbour-signature route below, covers *"sitios **no sujetos** a la Ley de Copropiedad Inmobiliaria"*. **Tryzub cannot use it.**
+- **Art. 3 b)** is the condominium route, read from BCN on 30 Nov 2026: *"Jardines, azoteas y patios de los edificios, condominios o de alguna de sus unidades, con el consentimiento del comité de administración respectivo, conforme a las normas generales de la Ley de Copropiedad Inmobiliaria y a los respectivos reglamentos de copropiedad, **los que deberán autorizar expresamente la posibilidad de instalar colmenas** en dicho inmueble de acuerdo a lo dispuesto en las respectivas ordenanzas municipales."*
+- **The Olas de Punta Lobos reglamento never mentions bees or hives** (all 263 rules in `olas-de-punta-lobos-reglamento`). Art. 17 j) bans *"animales peligrosos"* and allows only domestic pets on fenced lots.
+
+**Is the lot inside the urban limit?** Almost certainly, though the DOM has not confirmed it in writing. Three records point that way: the DOM approved the 31-lot subdivision with land cessions (resolución N° 7, 13 Apr 2023), the empty lot paid the 100% *sitio eriazo* surcharge that Ley 17.235 levies only in urban areas, and the water is urban network water. One question to the DOM settles it.
+
+| | |
+|---|---|
+| 🏙️ **If inside (likely)** | Amend the reglamento so it expressly allows hives (assembly vote, deed, registration at the CBR Pichilemu), then get the administration committee's consent, then register with SAG |
+| 🌾 **If outside** | Decreto 22 does not apply: register with SAG, mark the hive, keep the notebook. The condo rules still bind: art. 17 j) "dangerous animals" is a fine risk (1–5 UF, double for repeats) if a neighbour complains, so ask the committee first anyway |
+| 💰 **Cost of compliance** | $0 in fees. The real cost is the assembly vote. |
+
+The sections below are kept as the July record; section 2 does not apply to Tryzub.
+
+---
+
+## ⚡ Bottom line (July 2026, superseded above)
 
 | | |
 |---|---|
@@ -60,7 +80,7 @@ The transitional article gave this a 24-month grace period from publication:
 
 Decreto 22 was published on **10 June 2024**. Twenty-four months later is **10 June 2026** — six weeks ago. **The grace period has expired.** If you're inside the urban limit, get the neighbours' signatures before the bees arrive, not after. 🖊️
 
-*(If the property were a condominio or subject to the Ley de Copropiedad Inmobiliaria, article 3 letter b) applies instead: you'd need the consent of the administration committee, and the copropiedad rules would have to expressly permit hives. Assuming Tryzub is a standalone house, letter a) is your path.)*
+*(Tryzub IS under the Ley de Copropiedad Inmobiliaria, so article 3 letter b) applies instead: the administration committee's consent, and a reglamento that expressly permits hives. See the correction at the top.)*
 
 ---
 
